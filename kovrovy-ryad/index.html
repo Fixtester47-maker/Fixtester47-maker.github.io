@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ковры для гостиной, спальни и прихожей. Подборка по размерам, советы по уходу и магазины ковров.">
+    <title>Ковровый ряд | Ковры для дома</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="masthead" id="top">
+        <div class="container masthead-inner">
+            <a class="wordmark" href="index.html">
+                <span class="wordmark-symbol" aria-hidden="true"></span>
+                Ковровый ряд
+            </a>
+            <nav class="main-nav" aria-label="Навигация сайта">
+                <a href="index.html" aria-current="page">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="stores.html">Где купить</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="container home-hero" aria-labelledby="home-title">
+            <div class="hero-copy">
+                <h1 id="home-title">Ковры для дома</h1>
+                <p>Посмотрите ковры в интерьере, сравните размеры и найдите магазин.</p>
+                <div class="actions">
+                    <a class="button button-light" href="catalog.html">Смотреть каталог <span aria-hidden="true">→</span></a>
+                    <a class="text-link" href="#rooms">Выбрать комнату <span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+            <!-- Фото интерьера: https://www.pexels.com/photo/10888428/ -->
+            <div class="hero-media">
+                <img class="hero-image" src="assets/hero-interior.jpg"
+                    srcset="assets/sand-rug.jpg 900w, assets/hero-interior.jpg 1440w"
+                    sizes="(min-width: 80rem) 40rem, (min-width: 48rem) 50vw, 100vw" width="1440" height="2160"
+                    alt="Ковёр в бежевых тонах под круглым столиком в гостиной с арочным окном" fetchpriority="high">
+            </div>
+        </section>
+
+        <section class="container home-section" id="rooms" aria-labelledby="rooms-title">
+            <div class="section-heading"><h2 id="rooms-title">Ковры по комнатам</h2></div>
+            <div class="room-grid">
+                <a class="room-card" href="catalog.html?room=living">
+                    <img src="assets/living-room.jpg" width="960" height="1707" alt="" loading="lazy">
+                    <span>В гостиную <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="room-card" href="catalog.html?room=bedroom">
+                    <img src="assets/bed-foot-rug.jpg" width="900" height="1200" alt="" loading="lazy">
+                    <span>В спальню <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="room-card" href="catalog.html?room=hall">
+                    <img src="assets/hall-runner.jpg" width="900" height="600" alt="" loading="lazy">
+                    <span>В прихожую <span aria-hidden="true">→</span></span>
+                </a>
+            </div>
+        </section>
+
+        <section class="feature-strip" aria-labelledby="featured-title">
+            <div class="container home-section">
+                <div class="section-heading section-heading-action">
+                    <h2 id="featured-title">Из подборки</h2>
+                    <a class="text-link" href="catalog.html">Все 12 ковров <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="featured-grid">
+                    <a class="feature-card" href="catalog.html#oriental">
+                        <img src="assets/oriental-rug.jpg" width="960" height="1280" alt="" loading="lazy">
+                        <span class="feature-name">Восточный орнамент</span><span class="feature-size">160 × 230 см</span>
+                    </a>
+                    <a class="feature-card" href="catalog.html#light-texture">
+                        <img src="assets/textured-rug.jpg" width="960" height="640" alt="" loading="lazy">
+                        <span class="feature-name">Светлый рельеф</span><span class="feature-size">120 × 170 см</span>
+                    </a>
+                    <a class="feature-card" href="catalog.html#blue-runner">
+                        <img src="assets/blue-runner.jpg" width="900" height="643" alt="" loading="lazy">
+                        <span class="feature-name">Синяя дорожка</span><span class="feature-size">80 × 180 см</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container home-section" aria-labelledby="sizes-title">
+            <div class="size-guide">
+                <img src="assets/rug-on-floor.jpg" width="960" height="1280"
+                    alt="Край ковра с узором на деревянном полу" loading="lazy">
+                <div class="size-guide-copy">
+                    <h2 id="sizes-title">Сначала замерьте пол</h2>
+                    <p>Разметьте место малярной лентой. Для гостиной измерьте ширину дивана, для прихожей оставьте полоску пола вдоль стен и проверьте, как открывается дверь.</p>
+                    <div class="size-links" aria-label="Подбор по длине или диаметру">
+                        <a href="catalog.html?size=small">До 160 см</a>
+                        <a href="catalog.html?size=medium">160–239 см</a>
+                        <a href="catalog.html?size=large">От 240 см</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container home-section journal" id="materials" aria-labelledby="journal-title">
+            <div class="section-heading"><h2 id="journal-title">Новости и советы</h2></div>
+
+            <!-- Рубрики и поиск меняют состав списка на этой же странице. -->
+            <div class="feed-tools">
+                <div class="filters" role="group" aria-label="Рубрики">
+                    <button class="filter" type="button" data-category="all" aria-pressed="true">Все материалы</button>
+                    <button class="filter" type="button" data-category="new" aria-pressed="false">Новинки</button>
+                    <button class="filter" type="button" data-category="choice" aria-pressed="false">Выбор ковра</button>
+                    <button class="filter" type="button" data-category="care" aria-pressed="false">Уход</button>
+                </div>
+                <div class="search-field" role="search">
+                    <input type="search" id="search" aria-label="Поиск по ленте" placeholder="Поиск по ленте">
+                </div>
+            </div>
+
+            <!-- Фото лежат в assets. Текст каждой статьи хранится в её template. -->
+            <section class="feed" id="feed" aria-label="Материалы" tabindex="-1">
+                <article class="story" data-category="new">
+                    <!-- Pexels: https://www.pexels.com/photo/a-rug-on-the-floor-with-a-chair-and-a-table-27830092/ -->
+                    <img class="story-photo" src="assets/oriental-rug.jpg" width="208" height="124" alt="Ковёр с красным орнаментом у кресла" loading="lazy">
+                    <div class="story-summary">
+                        <div class="story-meta"><time datetime="2026-11-27">27.11.2026</time><span class="topic">Новинки</span></div>
+                        <h3 class="story-title" id="story-oriental">Ковры с восточным рисунком</h3>
+                        <p class="story-excerpt">Смотрим, как красный орнамент и тёмно-синяя кайма сочетаются с деревом и однотонной мебелью.</p>
+                    </div>
+                    <button type="button" class="read-story" aria-haspopup="dialog" aria-describedby="story-oriental">Читать <span aria-hidden="true">→</span></button>
+                    <template>
+                        <p>Если в комнате уже много рисунков, начните с ковра со спокойной каймой и мелким орнаментом. Крупный медальон лучше видно там, где центр ковра остаётся открытым.</p>
+                        <p>Подберите один цвет из рисунка и повторите его в подушке или пледе. Даже небольшого совпадения хватит, чтобы ковёр смотрелся на своём месте.</p>
+                    </template>
+                </article>
+
+                <article class="story" data-category="choice">
+                    <!-- Pexels: https://www.pexels.com/photo/traditional-cozy-living-room-with-stairs-30670363/ -->
+                    <img class="story-photo" src="assets/living-room.jpg" width="208" height="124" alt="Узорчатый ковёр в гостиной перед диваном" loading="lazy">
+                    <div class="story-summary">
+                        <div class="story-meta"><time datetime="2026-11-24">24.11.2026</time><span class="topic">Выбор ковра</span></div>
+                        <h3 class="story-title" id="story-living-room">Как подобрать ковёр под диван</h3>
+                        <p class="story-excerpt">Два способа разложить ковёр в гостиной и простой замер, который можно сделать до покупки.</p>
+                    </div>
+                    <button type="button" class="read-story" aria-haspopup="dialog" aria-describedby="story-living-room">Читать <span aria-hidden="true">→</span></button>
+                    <template>
+                        <p>Есть два удобных варианта. В небольшом зале поставьте на ковёр передние ножки дивана и кресел. В просторной гостиной ковёр может целиком вместить диванную группу вместе с журнальным столиком.</p>
+                        <p>Выложите контур будущего ковра малярной лентой. Так проще увидеть, хватает ли места для прохода, и проверить, свободно ли открываются двери.</p>
+                    </template>
+                </article>
+
+                <article class="story" data-category="care">
+                    <!-- Pexels: https://www.pexels.com/photo/decorated-carpet-on-floor-15033614/ -->
+                    <img class="story-photo" src="assets/rug-on-floor.jpg" width="208" height="124" alt="Край узорчатого ковра на деревянном полу" loading="lazy">
+                    <div class="story-summary">
+                        <div class="story-meta"><time datetime="2026-11-21">21.11.2026</time><span class="topic">Уход</span></div>
+                        <h3 class="story-title" id="story-underlay">Что делать, если ковёр скользит</h3>
+                        <p class="story-excerpt">Как подобрать подложку и почему её край должен оставаться под ковром.</p>
+                    </div>
+                    <button type="button" class="read-story" aria-haspopup="dialog" aria-describedby="story-underlay">Читать <span aria-hidden="true">→</span></button>
+                    <template>
+                        <p>Начните с подложки, рассчитанной на ваше напольное покрытие. Перед укладкой проверьте рекомендации производителя, особенно если пол покрыт лаком или имеет подогрев.</p>
+                        <p>Подрежьте подложку так, чтобы она не выглядывала по краям. Разложите её на чистом сухом полу и разгладьте ковёр от центра к углам.</p>
+                    </template>
+                </article>
+
+                <article class="story" data-category="new">
+                    <!-- Pexels: https://www.pexels.com/photo/textured-beige-carpet-with-floral-pattern-in-soft-light-30458072/ -->
+                    <img class="story-photo" src="assets/textured-rug.jpg" width="208" height="124" alt="Светлый ковёр с рельефным цветочным узором" loading="lazy">
+                    <div class="story-summary">
+                        <div class="story-meta"><time datetime="2026-11-18">18.11.2026</time><span class="topic">Новинки</span></div>
+                        <h3 class="story-title" id="story-texture">Светлые ковры с рельефным узором</h3>
+                        <p class="story-excerpt">На однотонном ковре рисунок задаёт высота ворса. Вот что стоит посмотреть вживую.</p>
+                    </div>
+                    <button type="button" class="read-story" aria-haspopup="dialog" aria-describedby="story-texture">Читать <span aria-hidden="true">→</span></button>
+                    <template>
+                        <p>У светлых ковров рисунок часто заметнее при боковом освещении. Если есть образец, положите его у окна, а потом перенесите туда, где обычно горит лампа.</p>
+                        <p>Проведите ладонью по ворсу в обе стороны. Некоторые ковры от этого кажутся темнее или светлее. При выборе между двумя оттенками это проще заметить в комнате, где будет лежать ковёр.</p>
+                    </template>
+                </article>
+
+                <article class="story" data-category="choice">
+                    <!-- Pexels: https://www.pexels.com/photo/nightstand-by-bed-in-rustic-bedroom-13722068/ -->
+                    <img class="story-photo" src="assets/bedroom.jpg" width="208" height="124" alt="Ковёр на деревянном полу у кровати и тумбы" loading="lazy">
+                    <div class="story-summary">
+                        <div class="story-meta"><time datetime="2026-11-15">15.11.2026</time><span class="topic">Выбор ковра</span></div>
+                        <h3 class="story-title" id="story-bedroom">Ковёр для спальни</h3>
+                        <p class="story-excerpt">Когда удобнее большой ковёр под кроватью, а когда хватит двух дорожек по бокам.</p>
+                    </div>
+                    <button type="button" class="read-story" aria-haspopup="dialog" aria-describedby="story-bedroom">Читать <span aria-hidden="true">→</span></button>
+                    <template>
+                        <p>Если есть место, сдвиньте большой ковёр ближе к изножью. Оставьте по бокам достаточно ткани, чтобы утром можно было поставить на неё обе ноги.</p>
+                        <p>Для узкой спальни подойдут две прикроватные дорожки. Проверьте, проходят ли по ним дверцы шкафа и выдвижные ящики под кроватью.</p>
+                    </template>
+                </article>
+
+                <article class="story" data-category="care">
+                    <!-- Pexels: https://www.pexels.com/photo/extreme-close-up-of-the-texture-of-a-rug-6757426/ -->
+                    <img class="story-photo" src="assets/rug-fibres.jpg" width="208" height="124" alt="Светлый ворс ковра крупным планом" loading="lazy">
+                    <div class="story-summary">
+                        <div class="story-meta"><time datetime="2026-11-12">12.11.2026</time><span class="topic">Уход</span></div>
+                        <h3 class="story-title" id="story-stain">Первые действия при пятне на ковре</h3>
+                        <p class="story-excerpt">Что можно сделать сразу и в какой момент лучше заглянуть в инструкцию по уходу.</p>
+                    </div>
+                    <button type="button" class="read-story" aria-haspopup="dialog" aria-describedby="story-stain">Читать <span aria-hidden="true">→</span></button>
+                    <template>
+                        <p>Промокните жидкость чистой белой салфеткой от краёв пятна к центру. Салфетку меняйте по мере намокания. Сильное трение может повредить ворс и разнести пятно.</p>
+                        <p>Перед применением чистящего средства прочитайте ярлык ковра. Если средство подходит, сначала проверьте его на незаметном участке.</p>
+                    </template>
+                </article>
+            </section>
+
+            <div class="feed-bottom">
+                <p id="feed-status" role="status"></p>
+                <div id="no-results" hidden>
+                    <button class="text-button" type="button" id="reset-filters">Сбросить фильтры</button>
+                </div>
+                <nav class="pagination" id="pagination" aria-label="Страницы ленты" hidden>
+                    <button type="button" id="previous-page" disabled>Назад</button>
+                    <span id="page-label"></span>
+                    <button type="button" id="next-page">Далее</button>
+                </nav>
+            </div>
+        </section>
+
+        <section class="container home-section purchase-strip" aria-labelledby="purchase-title">
+            <div><h2 id="purchase-title">Где посмотреть вживую</h2>
+                <p>Посмотрите примеры магазинов и список вопросов для продавца.</p></div>
+            <a class="button" href="stores.html">Перейти к магазинам <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+
+    <!-- Одно окно используется для всех материалов. -->
+    <dialog class="story-dialog" id="story-dialog" aria-labelledby="dialog-title">
+        <header class="dialog-heading">
+            <div>
+                <div class="story-meta" id="dialog-meta"></div>
+                <h2 id="dialog-title">Материал</h2>
+            </div>
+            <button type="button" id="close-story" class="close-story" aria-label="Закрыть материал" autofocus>×</button>
+        </header>
+        <div id="dialog-photo"></div>
+        <div class="dialog-copy" id="dialog-copy"></div>
+    </dialog>
+
+    <footer class="site-footer" id="about">
+        <div class="container footer-inner">
+            <p><strong>Ковровый ряд</strong><span>Учебный проект о домашних коврах</span></p>
+            <nav aria-label="Разделы в подвале"><a href="catalog.html">Каталог</a><a href="stores.html">Где купить</a></nav>
+            <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
+</body>
+</html>
